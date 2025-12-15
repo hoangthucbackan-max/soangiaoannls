@@ -282,9 +282,9 @@ if st.button("🚀 SOẠN GIÁO ÁN NGAY"):
 
                 | HOẠT ĐỘNG CỦA GIÁO VIÊN | HOẠT ĐỘNG CỦA HỌC SINH |
                 |---|---|
-                | **1. Hoạt động 1 - Khởi động:**<br>- GV tổ chức... | - HS tham gia kèm đội hình khởi động... |
-                | **2. Hoạt động 2 - Hình thành kiến thức mới:**<br>- GV hướng dẫn... | - HS quan sát kèm đội hình quan sát... |
-                | **3. Hoạt động 3 - Thực hành - luyện tập:**<br>- GV yêu cầu... | - HS thực hiện kèm đội hình thực hành... |
+                | **1. Hoạt động 1 - Khởi động:**<br>- GV tổ chức... | - HS tham gia khởi động... |
+                | **2. Hoạt động 2 - Hình thành kiến thức mới:**<br>- GV hướng dẫn... | - HS quan sát... |
+                | **3. Hoạt động 3 - Thực hành - luyện tập:**<br>- GV yêu cầu... | - HS thực hiện... |
                 | **4. Hoạt động 4 - Vận dụng:**<br>- GV gợi mở... | - HS chia sẻ... |
 
                 YÊU CẦU CHI TIẾT CHO TIẾN TRÌNH DẠY HỌC:
